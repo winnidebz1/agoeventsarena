@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Kingdom Events Organisers</title>
+    <link rel="stylesheet" href="kingdom.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        .gallery-masonry {
+            column-count: 3;
+            column-gap: 20px;
+        }
+
+        .masonry-item {
+            display: inline-block;
+            width: 100%;
+            margin-bottom: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .masonry-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 2px;
+            transition: transform 0.5s ease;
+        }
+
+        .masonry-item:hover img {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .gallery-masonry {
+                column-count: 2;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-masonry {
+                column-count: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav class="kingdom-nav">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-brand">
+                <i class="fa-solid fa-arrow-left"
+                    style="font-size: 0.8rem; margin-bottom: 5px; color: var(--k-gold);"></i>
+                <span style="font-size: 0.7rem; letter-spacing: 0.1em; color: var(--k-green);">BACK TO GROUP</span>
+            </a>
+            <a href="kingdom.html" class="nav-brand">
+                <img src="KEO.png" alt="Kingdom Events Organisers" class="nav-logo-img">
+                <span class="nav-brand-text">Kingdom Events Organisers</span>
+            </a>
+            <div class="nav-links">
+                <a href="kingdom.html" class="nav-link">Home</a>
+                <a href="kingdom-about.html" class="nav-link">About</a>
+                <a href="kingdom-services.html" class="nav-link">Services</a>
+                <a href="kingdom-gallery.html" class="nav-link active">Gallery</a>
+                <a href="kingdom-blog.html" class="nav-link">Blog</a>
+                <a href="kingdom-contact.html" class="btn btn-outline btn-sm" style="padding: 8px 20px;">Book Now</a>
+            </div>
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <div class="bg-white" style="padding: 100px 0 60px; text-align: center;">
+        <div class="container">
+            <h1 class="section-title">Visual Stories</h1>
+            <p>Moments of grace, captured in time.</p>
+        </div>
+    </div>
+
+    <!-- GALLERY GRID -->
+    <section class="section-padding bg-cream">
+        <div class="container">
+            <div class="gallery-masonry">
+                <div class="masonry-item"><img
+                        src="https://images.unsplash.com/photo-1519225468359-2996bc140aaa?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Wedding"></div>
+                <div class="masonry-item"><img
+                        src="https://images.unsplash.com/photo-1520854221256-17451cc330e7?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Table Setting"></div>
+                <div class="masonry-item"><img
+                        src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Event Aisle"></div>
+                <div class="masonry-item"><img
+                        src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Celebration"></div>
+                <div class="masonry-item"><img
+                        src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Bride"></div>
+                <div class="masonry-item"><img
+                        src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Reception"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="kingdom-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="KEO.png" alt="KEO" style="height: 60px; margin-bottom: 20px;">
+                    <div style="font-family: var(--font-serif); font-size: 1.1rem; color: var(--k-gold);">Accra, Ghana
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="kingdom-about.html">About Us</a></li>
+                        <li><a href="kingdom-services.html">Services</a></li>
+                        <li><a href="kingdom-gallery.html">Portfolio</a></li>
+                        <li><a href="kingdom-contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Kingdom Events Organisers.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

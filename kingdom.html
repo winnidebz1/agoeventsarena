@@ -4,128 +4,234 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kingdom Events Organisers - Kingdom-Centered Events</title>
+    <title>Kingdom Events Organisers | Luxury Wedding & Event Planning Ghana</title>
     <meta name="description"
-        content="Kingdom Events Organisers - Specializing in kingdom-centered weddings, conferences, and Christian gatherings in Accra, Ghana.">
+        content="Kingdom Events Organisers - Faith-driven luxury event planning in Ghana. Specializing in kingdom-centered weddings, conferences, and Christian gatherings.">
 
-    <!-- Google Fonts -->
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="brand-pages.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="kingdom.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
-<body class="brand-page kingdom-page">
-    <!-- Header -->
-    <header class="brand-header">
-        <a href="index.html" class="back-button">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round" />
-            </svg>
-            <span>Back to Home</span>
-        </a>
+<body>
+
+    <!-- STICKY HEADER -->
+    <nav class="kingdom-nav">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-brand">
+                <i class="fa-solid fa-arrow-left"
+                    style="font-size: 0.8rem; margin-bottom: 5px; color: var(--k-gold);"></i>
+                <span style="font-size: 0.7rem; letter-spacing: 0.1em; color: var(--k-green);">BACK TO GROUP</span>
+            </a>
+
+            <a href="kingdom.html" class="nav-brand">
+                <img src="KEO.png" alt="Kingdom Events Organisers" class="nav-logo-img">
+                <span class="nav-brand-text">Kingdom Events Organisers</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="kingdom.html" class="nav-link active">Home</a>
+                <a href="kingdom-about.html" class="nav-link">About</a>
+                <a href="kingdom-services.html" class="nav-link">Services</a>
+                <a href="kingdom-gallery.html" class="nav-link">Gallery</a>
+                <a href="kingdom-blog.html" class="nav-link">Blog</a>
+                <a href="kingdom-contact.html" class="btn btn-outline btn-sm" style="padding: 8px 20px;">Book Now</a>
+            </div>
+
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero-wrapper">
+        <div class="hero-fallback"></div>
+        <!-- Video BG Placeholder: <video autoplay muted loop class="hero-video-bg"><source src="path/to/video.mp4" type="video/mp4"></video> -->
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1 class="hero-headline">Crafting God-Glorifying Events<br>with Excellence.</h1>
+            <p class="hero-subheadline">Luxury wedding planning and faith-driven event coordination in Ghana.</p>
+            <div class="hero-buttons">
+                <a href="kingdom-contact.html" class="btn btn-green">Book an Event Consultation</a>
+                <a href="kingdom-gallery.html" class="btn btn-outline">View Our Work</a>
+            </div>
+        </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="brand-hero kingdom-hero">
-        <div class="brand-hero-content">
-            <div class="brand-logo-large">
-                <img src="KEO.png" alt="Kingdom Events Organisers">
+    <!-- WELCOME SECTION -->
+    <section class="section-padding welcome-section text-center">
+        <div class="container">
+            <div class="welcome-text-block">
+                <h2 class="section-title text-gold">Where Purpose Meets Excellence.</h2>
+                <div class="divider-gold"></div>
+                <p>Kingdom Events Organisers is a faith-driven event planning and coordinating company dedicated to
+                    creating gatherings that honour God and transform lives. We specialize in kingdom-centered weddings,
+                    conferences, and Christian celebrations—crafted with prayer, intentionality, and luxury-level
+                    planning.</p>
             </div>
-            <h1 class="brand-title">Kingdom Events Organisers</h1>
-            <p class="brand-slogan">Kingdom-centered weddings, conferences, and Christian gatherings</p>
-            <div class="accent-line kingdom-accent"></div>
-        </div>
-    </section>
 
-    <!-- About Section -->
-    <section class="brand-about kingdom-about">
-        <div class="container">
-            <h2 class="section-title">Our Mission</h2>
-            <p class="section-text">
-                Kingdom Events Organisers is dedicated to creating sacred, meaningful events that honor God and bring
-                people together in faith. We specialize in kingdom-centered weddings, powerful conferences, and
-                transformative Christian gatherings that leave lasting spiritual impact. Every event we organize is
-                infused with purpose, excellence, and divine presence.
-            </p>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section class="brand-services kingdom-services">
-        <div class="container">
-            <h2 class="section-title">Our Services</h2>
-            <div class="services-grid">
-                <div class="service-card kingdom-card">
-                    <div class="service-icon kingdom-gradient">
-                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M4.31802 6.31802C2.56066 8.07538 2.56066 10.9246 4.31802 12.682L12.0001 20.364L19.682 12.682C21.4393 10.9246 21.4393 8.07538 19.682 6.31802C17.9246 4.56066 15.0754 4.56066 13.318 6.31802L12.0001 7.63609L10.682 6.31802C8.92462 4.56066 6.07538 4.56066 4.31802 6.31802Z"
-                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Kingdom Weddings</h3>
-                    <p class="service-description">Christ-centered wedding ceremonies that celebrate covenant love and
-                        honor God's design for marriage.</p>
+            <div class="values-grid">
+                <div class="value-item">
+                    <div class="value-icon"><i class="fa-solid fa-hands-praying"></i></div>
+                    <h3 class="value-title">Purpose-Driven<br>Planning</h3>
                 </div>
-
-                <div class="service-card kingdom-card">
-                    <div class="service-icon kingdom-gradient">
-                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M12 6.25278V19.2528M12 6.25278C10.8321 5.47686 9.24649 5 7.5 5C5.75351 5 4.16789 5.47686 3 6.25278V19.2528C4.16789 18.4769 5.75351 18 7.5 18C9.24649 18 10.8321 18.4769 12 19.2528M12 6.25278C13.1679 5.47686 14.7535 5 16.5 5C18.2465 5 19.8321 5.47686 21 6.25278V19.2528C19.8321 18.4769 18.2465 18 16.5 18C14.7535 18 13.1679 18.4769 12 19.2528"
-                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Christian Conferences</h3>
-                    <p class="service-description">Powerful conferences and seminars that inspire, educate, and
-                        transform lives through biblical truth.</p>
+                <div class="value-item">
+                    <div class="value-icon"><i class="fa-solid fa-dove"></i></div>
+                    <h3 class="value-title">Spirit-Led<br>Execution</h3>
                 </div>
-
-                <div class="service-card kingdom-card">
-                    <div class="service-icon kingdom-gradient">
-                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M17 20H22V18C22 16.3431 20.6569 15 19 15C18.0444 15 17.1931 15.4468 16.6438 16.1429M17 20H7M17 20V18C17 17.3438 16.8736 16.717 16.6438 16.1429M7 20H2V18C2 16.3431 3.34315 15 5 15C5.95561 15 6.80686 15.4468 7.35625 16.1429M7 20V18C7 17.3438 7.12642 16.717 7.35625 16.1429M7.35625 16.1429C8.0935 14.301 9.89482 13 12 13C14.1052 13 15.9065 14.301 16.6438 16.1429M15 7C15 8.65685 13.6569 10 12 10C10.3431 10 9 8.65685 9 7C9 5.34315 10.3431 4 12 4C13.6569 4 15 5.34315 15 7ZM21 10C21 11.1046 20.1046 12 19 12C17.8954 12 17 11.1046 17 10C17 8.89543 17.8954 8 19 8C20.1046 8 21 8.89543 21 10ZM7 10C7 11.1046 6.10457 12 5 12C3.89543 12 3 11.1046 3 10C3 8.89543 3.89543 8 5 8C6.10457 8 7 8.89543 7 10Z"
-                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Church Gatherings</h3>
-                    <p class="service-description">Memorable church events, crusades, and community gatherings that
-                        strengthen faith and fellowship.</p>
-                </div>
-
-                <div class="service-card kingdom-card">
-                    <div class="service-icon kingdom-gradient">
-                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
-                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Ministry Events</h3>
-                    <p class="service-description">Strategic planning and execution of ministry outreach events,
-                        fundraisers, and kingdom initiatives.</p>
+                <div class="value-item">
+                    <div class="value-icon"><i class="fa-solid fa-star"></i></div>
+                    <h3 class="value-title">Luxury<br>Excellence</h3>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="brand-cta kingdom-cta">
+    <!-- FEATURED SERVICES -->
+    <section class="section-padding bg-white">
         <div class="container">
-            <h2 class="cta-title">Let's Create Kingdom Impact Together</h2>
-            <p class="cta-text">Partner with us for your next faith-centered event</p>
-            <a href="#contact" class="cta-button kingdom-btn">Start Planning</a>
+            <div class="text-center" style="margin-bottom: 60px;">
+                <h2 class="section-title">Our Expertise</h2>
+            </div>
+
+            <div class="services-cards-grid">
+                <!-- Card 1 -->
+                <div class="luxury-card">
+                    <div class="value-icon"><i class="fa-solid fa-rings-wedding"></i></div>
+                    <h3 class="card-title">Custom Wedding Planning</h3>
+                    <p class="card-desc">Spirit-led planning for sacred and unforgettable wedding celebrations.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="luxury-card">
+                    <div class="value-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+                    <h3 class="card-title">Event Coordination</h3>
+                    <p class="card-desc">Seamless oversight ensuring your event unfolds with grace and perfection.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="luxury-card">
+                    <div class="value-icon"><i class="fa-solid fa-church"></i></div>
+                    <h3 class="card-title">Christian Conferences</h3>
+                    <p class="card-desc">Events designed to inspire, uplift, and honour God’s presence.</p>
+                </div>
+            </div>
         </div>
     </section>
 
-    <script src="script.js"></script>
+    <!-- WHY CHOOSE US -->
+    <section class="section-padding bg-green text-center">
+        <div class="container why-us-content">
+            <h2 class="section-title text-gold">Designed with Intentionality.<br>Executed with Grace.</h2>
+            <div class="divider-gold"></div>
+
+            <ul class="why-list">
+                <li>We combine prayer with premium planning.</li>
+                <li>Every detail is handled with excellence.</li>
+                <li>We curate atmospheres that reflect God’s presence.</li>
+                <li>Your event becomes more than a gathering — it becomes an encounter.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- GALLERY PREVIEW -->
+    <section class="section-padding bg-cream">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 40px;">
+                <h2 class="section-title">A Glimpse of Elegance</h2>
+            </div>
+
+            <div class="gallery-grid-4">
+                <div class="gallery-item"><img
+                        src="https://images.unsplash.com/photo-1519225468359-2996bc140aaa?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Weeding Details" class="gallery-img"></div>
+                <div class="gallery-item"><img
+                        src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Bride" class="gallery-img"></div>
+                <div class="gallery-item"><img
+                        src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Event Setup" class="gallery-img"></div>
+                <div class="gallery-item"><img
+                        src="https://images.unsplash.com/photo-1520854221256-17451cc330e7?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Table Setting" class="gallery-img"></div>
+            </div>
+
+            <div class="text-center">
+                <a href="kingdom-gallery.html" class="btn btn-outline">View Full Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section-padding bg-white">
+        <div class="container">
+            <div class="testimonial-slider">
+                <div class="quote-icon">“</div>
+                <p class="testimonial-text">It was more than just a wedding; it was a spiritual encounter. The team
+                    handled every detail with such grace and precision. Truly kingdom excellence!</p>
+                <div class="divider-gold" style="width: 40px; height: 1px;"></div>
+                <p class="testimonial-author">Sarah & David A.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="section-padding cta-section">
+        <div class="container">
+            <h2 class="section-title">Ready to Create a Purpose-Driven Celebration?</h2>
+            <br><br>
+            <a href="kingdom-contact.html" class="btn btn-green">Start Your Booking</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="kingdom-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="KEO.png" alt="KEO" style="height: 60px; margin-bottom: 20px;">
+                    <p style="font-size: 0.9rem; margin-bottom: 20px; color: rgba(255,255,255,0.8);">
+                        Honouring God through beauty, structure, and order.
+                    </p>
+                    <div style="font-family: var(--font-serif); font-size: 1.1rem; color: var(--k-gold);">Accra, Ghana
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links" style="font-size: 0.9rem;">
+                        <li><a href="kingdom-about.html">About Us</a></li>
+                        <li><a href="kingdom-services.html">Services</a></li>
+                        <li><a href="kingdom-gallery.html">Portfolio</a></li>
+                        <li><a href="kingdom-contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul class="footer-links" style="font-size: 0.9rem;">
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">WhatsApp</a></li>
+                        <li><a href="#">Email Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2025 Kingdom Events Organisers. Part of Ago's Events Arena Group.
+            </div>
+        </div>
+    </footer>
+
 </body>
 
 </html>

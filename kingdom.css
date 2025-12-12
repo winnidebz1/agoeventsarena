@@ -1,0 +1,642 @@
+/* ==========================================================================
+   KINGDOM EVENTS ORGANISERS - LUXURY THEME
+   ========================================================================== */
+
+:root {
+    /* Brand Colors */
+    --k-cream: #f7f3ee;
+    --k-green: #113e2d;
+    --k-gold: #D4AF37;
+    --k-white: #ffffff;
+    --k-black: #1a1a1a;
+
+    /* Typography */
+    --font-serif: 'Cormorant Garamond', serif;
+    --font-sans: 'Montserrat', sans-serif;
+
+    /* Spacing & Layout */
+    --container-width: 1200px;
+    --section-padding: 100px 20px;
+
+    /* Effects */
+    --soft-shadow: 0 10px 40px rgba(17, 62, 45, 0.08);
+    --gold-glow: 0 5px 15px rgba(212, 175, 55, 0.3);
+    --hover-transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* ===================================
+   RESET & BASE STYLES
+   =================================== */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--k-cream);
+    color: var(--k-green);
+    font-family: var(--font-sans);
+    line-height: 1.7;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    margin: 0;
+    line-height: 1.2;
+}
+
+p {
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--hover-transition);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ===================================
+   UTILITIES
+   =================================== */
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-gold {
+    color: var(--k-gold);
+}
+
+.bg-green {
+    background-color: var(--k-green);
+    color: var(--k-cream);
+}
+
+.bg-cream {
+    background-color: var(--k-cream);
+}
+
+.bg-white {
+    background-color: var(--k-white);
+}
+
+.section-title {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-padding {
+    padding: var(--section-padding);
+}
+
+/* Gold Divider Line */
+.divider-gold {
+    width: 60px;
+    height: 2px;
+    background-color: var(--k-gold);
+    margin: 20px auto;
+}
+
+/* ===================================
+   NAVIGATION (Sticky)
+   =================================== */
+.kingdom-nav {
+    position: sticky;
+    top: 0;
+    background-color: rgba(247, 243, 238, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    padding: 15px 0;
+    transition: var(--hover-transition);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+}
+
+.nav-logo-img {
+    height: 50px;
+    width: auto;
+    margin-bottom: 5px;
+}
+
+.nav-brand-text {
+    font-family: var(--font-serif);
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+    color: var(--k-green);
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-link {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--k-green);
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: var(--k-gold);
+    transition: var(--hover-transition);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+    color: var(--k-green);
+}
+
+/* ===================================
+   BUTTONS
+   =================================== */
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.15em;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: var(--hover-transition);
+    text-align: center;
+}
+
+.btn-green {
+    background-color: var(--k-green);
+    color: var(--k-cream);
+    border: 1px solid var(--k-green);
+}
+
+.btn-green:hover {
+    background-color: var(--k-gold);
+    border-color: var(--k-gold);
+    color: var(--k-green);
+    box-shadow: var(--gold-glow);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid var(--k-green);
+    color: var(--k-green);
+}
+
+.btn-outline:hover {
+    background-color: var(--k-green);
+    color: var(--k-cream);
+    box-shadow: var(--soft-shadow);
+}
+
+/* ===================================
+   HERO SECTION (HOME)
+   =================================== */
+.hero-wrapper {
+    position: relative;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    text-align: center;
+    background-color: #dcdcdcdc;
+    /* Fallback */
+}
+
+.hero-video-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: 0;
+    opacity: 0.8;
+    /* Slightly visible but overlaid */
+}
+
+/* If no video, use a fallback image/gradient */
+.hero-fallback {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(17, 62, 45, 0.4), rgba(17, 62, 45, 0.2)), url('https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+    z-index: 0;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(247, 243, 238, 0.75);
+    /* Soft Cream Overlay */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    padding: 0 20px;
+    animation: fadeInUp 1.2s ease-out;
+}
+
+.hero-headline {
+    font-size: 3.5rem;
+    font-weight: 500;
+    color: var(--k-green);
+    margin-bottom: 20px;
+    letter-spacing: 0.02em;
+}
+
+.hero-subheadline {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 40px;
+    letter-spacing: 0.05em;
+    font-weight: 300;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* ===================================
+   WELCOME SECTION
+   =================================== */
+.welcome-section {
+    background-color: var(--k-cream);
+}
+
+.welcome-text-block {
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.value-item {
+    text-align: center;
+    padding: 30px;
+    transition: var(--hover-transition);
+    border-top: 1px solid transparent;
+}
+
+.value-item:hover {
+    border-top: 1px solid var(--k-gold);
+    transform: translateY(-5px);
+}
+
+.value-icon {
+    font-size: 2rem;
+    color: var(--k-gold);
+    margin-bottom: 20px;
+}
+
+.value-title {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: var(--k-green);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+/* ===================================
+   FEATURED SERVICES CARDS
+   =================================== */
+.services-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.luxury-card {
+    background: var(--k-white);
+    padding: 40px 30px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    /* Thin gold border */
+    text-align: center;
+    transition: var(--hover-transition);
+    position: relative;
+}
+
+.luxury-card:hover {
+    border-color: var(--k-gold);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+    transform: scale(1.02);
+}
+
+.card-title {
+    font-size: 1.5rem;
+    color: var(--k-green);
+    margin: 20px 0;
+}
+
+.card-desc {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* ===================================
+   WHY CHOOSE US (Luxury Section)
+   =================================== */
+.why-us-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.why-list {
+    margin-top: 40px;
+    text-align: left;
+    display: inline-block;
+}
+
+.why-list li {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.why-list li::before {
+    content: '✦';
+    /* Star/Sparkle */
+    color: var(--k-gold);
+    margin-right: 15px;
+    font-size: 1.2rem;
+}
+
+/* ===================================
+   GALLERY PREVIEW
+   =================================== */
+.gallery-grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.gallery-item {
+    height: 300px;
+    overflow: hidden;
+    position: relative;
+}
+
+.gallery-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.gallery-item:hover .gallery-img {
+    transform: scale(1.1);
+}
+
+/* ===================================
+   TESTIMONIALS SLIDER (Simple)
+   =================================== */
+.testimonial-slider {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    background: var(--k-white);
+    padding: 60px 40px;
+    border: 1px solid var(--k-gold);
+    box-shadow: var(--soft-shadow);
+}
+
+.quote-icon {
+    font-size: 3rem;
+    color: var(--k-gold);
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.testimonial-text {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    font-style: italic;
+    color: var(--k-green);
+    margin-bottom: 30px;
+}
+
+.testimonial-author {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+}
+
+/* ===================================
+   CALL TO ACTION
+   =================================== */
+.cta-section {
+    background-color: var(--k-white);
+    text-align: center;
+}
+
+/* ===================================
+   CONTACT FORM
+   =================================== */
+.contact-form-wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--k-green);
+    padding: 60px 40px;
+    color: var(--k-cream);
+    box-shadow: var(--soft-shadow);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 15px;
+    background-color: transparent;
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    color: var(--k-cream);
+    font-family: var(--font-sans);
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--k-gold);
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    color: var(--k-gold);
+}
+
+/* ===================================
+   FOOTER
+   =================================== */
+.kingdom-footer {
+    background-color: var(--k-green);
+    color: var(--k-cream);
+    padding: 60px 20px 20px;
+    border-top: 3px solid var(--k-gold);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    max-width: var(--container-width);
+    margin: 0 auto 60px;
+}
+
+.footer-col h4 {
+    color: var(--k-gold);
+    margin-bottom: 25px;
+    font-size: 1.2rem;
+    letter-spacing: 0.1em;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a:hover {
+    color: var(--k-gold);
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+/* ===================================
+   ANIMATIONS
+   =================================== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes goldShimmer {
+    0% {
+        background-position: -200% 0;
+    }
+
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    /* Mobile menu implementation needed */
+    .mobile-menu-btn {
+        display: block;
+    }
+
+    .hero-headline {
+        font-size: 2.2rem;
+    }
+
+    .gallery-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+}

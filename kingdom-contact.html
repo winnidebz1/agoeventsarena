@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Kingdom Events Organisers</title>
+    <link rel="stylesheet" href="kingdom.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav class="kingdom-nav">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-brand">
+                <i class="fa-solid fa-arrow-left"
+                    style="font-size: 0.8rem; margin-bottom: 5px; color: var(--k-gold);"></i>
+                <span style="font-size: 0.7rem; letter-spacing: 0.1em; color: var(--k-green);">BACK TO GROUP</span>
+            </a>
+            <a href="kingdom.html" class="nav-brand">
+                <img src="KEO.png" alt="Kingdom Events Organisers" class="nav-logo-img">
+                <span class="nav-brand-text">Kingdom Events Organisers</span>
+            </a>
+            <div class="nav-links">
+                <a href="kingdom.html" class="nav-link">Home</a>
+                <a href="kingdom-about.html" class="nav-link">About</a>
+                <a href="kingdom-services.html" class="nav-link">Services</a>
+                <a href="kingdom-gallery.html" class="nav-link">Gallery</a>
+                <a href="kingdom-blog.html" class="nav-link">Blog</a>
+                <a href="kingdom-contact.html" class="bank btn btn-green active" style="padding: 8px 20px;">Book Now</a>
+            </div>
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <div class="bg-white text-center" style="padding: 100px 0 60px;">
+        <div class="container">
+            <h1 class="section-title">Start Your Journey</h1>
+            <div class="divider-gold"></div>
+            <p>We’d be honoured to partner with you in creating something beautiful.</p>
+        </div>
+    </div>
+
+    <!-- FORM SECTION -->
+    <section class="section-padding bg-cream">
+        <div class="container">
+            <div class="contact-form-wrapper">
+                <form>
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control" placeholder="Your Name">
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="hello@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" placeholder="+233 ...">
+                        </div>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label class="form-label">Event Type</label>
+                            <select class="form-control"
+                                style="background-color: var(--k-green); color: var(--k-cream);">
+                                <option>Wedding</option>
+                                <option>Corporate Event</option>
+                                <option>Church Conference</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Event Date</label>
+                            <input type="date" class="form-control">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="5" placeholder="Tell us about your vision..."></textarea>
+                    </div>
+
+                    <div class="text-center" style="margin-top: 30px;">
+                        <button type="submit" class="btn btn-outline"
+                            style="border-color: var(--k-gold); color: var(--k-gold); width: 100%;">Send
+                            Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQS ACCORDION -->
+    <section class="section-padding bg-white">
+        <div class="container" style="max-width: 800px;">
+            <div class="text-center">
+                <h2 class="section-title" style="font-size: 2rem;">Common Questions</h2>
+            </div>
+
+            <details style="margin-bottom: 20px; border-bottom: 1px solid var(--k-gold);">
+                <summary
+                    style="padding: 15px 0; cursor: pointer; font-family: var(--font-serif); font-size: 1.2rem; color: var(--k-green);">
+                    How far in advance should we book?</summary>
+                <div style="padding: 15px 0; color: #666;">We recommend booking 6-12 months in advance for weddings and
+                    major conferences to ensure availability.</div>
+            </details>
+            <details style="margin-bottom: 20px; border-bottom: 1px solid var(--k-gold);">
+                <summary
+                    style="padding: 15px 0; cursor: pointer; font-family: var(--font-serif); font-size: 1.2rem; color: var(--k-green);">
+                    Do you travel outside of Accra?</summary>
+                <div style="padding: 15px 0; color: #666;">Yes, we are available for events across Ghana and
+                    internationally upon request.</div>
+            </details>
+            <details style="margin-bottom: 20px; border-bottom: 1px solid var(--k-gold);">
+                <summary
+                    style="padding: 15px 0; cursor: pointer; font-family: var(--font-serif); font-size: 1.2rem; color: var(--k-green);">
+                    What is your pricing structure?</summary>
+                <div style="padding: 15px 0; color: #666;">Our pricing is custom-tailored based on the scale,
+                    complexity, and specific needs of your event. Please contact us for a consultation.</div>
+            </details>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="kingdom-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="KEO.png" alt="KEO" style="height: 60px; margin-bottom: 20px;">
+                    <div style="font-family: var(--font-serif); font-size: 1.1rem; color: var(--k-gold);">Accra, Ghana
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="kingdom-about.html">About Us</a></li>
+                        <li><a href="kingdom-services.html">Services</a></li>
+                        <li><a href="kingdom-gallery.html">Portfolio</a></li>
+                        <li><a href="kingdom-contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Kingdom Events Organisers.
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP WIDGET -->
+    <a href="https://wa.me/233000000000" target="_blank"
+        style="position: fixed; bottom: 30px; right: 30px; background-color: #25D366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 5px 15px rgba(0,0,0,0.2); z-index: 9999; font-size: 30px;">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</body>
+
+</html>
