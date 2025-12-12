@@ -474,3 +474,10 @@
         font-size: 0.95rem;
     }
 }
+
+/* Animation Utility */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
